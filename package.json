@@ -1,0 +1,16 @@
+{
+  "name": "girugi-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "mobile": "npm start --prefix apps/mobile --",
+    "admin": "npm run dev --prefix apps/admin"
+  },
+  "overrides": {
+    "react-native-svg": "15.12.1"
+  }
+}
